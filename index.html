@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sarnab Das — Performance Marketer Driving Measurable Growth</title>
+  <meta name="description" content="4.5+ years scaling brands in edtech, real estate, e-commerce and D2C through paid media, SEO/SEM, CRO and analytics." />
+  <meta property="og:title" content="Sarnab Das — Performance Marketer" />
+  <meta property="og:description" content="Driving compound growth across edtech, real estate, e-commerce and D2C." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">Sarnab Das</span>
+      </a>
+      <nav class="nav">
+        <a href="#top" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#words">Words</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="cta-pill">Let's talk →</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="badge">
+              <span class="badge-dot"></span>
+              Available for new engagements · Q2 2026
+            </div>
+            <h1>
+              Performance,<br/>
+              <span class="italic">measured in </span><span class="text-gradient">outcomes.</span>
+            </h1>
+            <p class="lead">
+              I'm <strong>Sarnab Das</strong> — a performance marketer with 4.5+ years architecting growth for brands in edtech, real estate, e-commerce and D2C. Data-driven, channel-agnostic, ROAS-obsessed.
+            </p>
+            <div class="btn-row">
+              <a href="#work" class="btn btn-primary">See the work →</a>
+              <a href="#contact" class="btn btn-ghost">Start a project</a>
+            </div>
+          </div>
+          <div>
+            <div class="portrait-wrap">
+              <img src="assets/sarnab-portrait.png" alt="Sarnab Das, performance marketer" width="1024" height="1280" />
+              <div class="portrait-card">
+                <div class="label">CURRENTLY</div>
+                <div class="text">Scaling D2C brands · Optimizing paid funnels · Writing on growth</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee-section" aria-hidden="true">
+      <div class="marquee" id="marquee">
+        <!-- duplicated via JS -->
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section container" id="about">
+      <div class="stats-head">
+        <div>
+          <div class="eyebrow">By the numbers</div>
+          <h2>Strategy is opinion.<br/><span class="italic">Performance is</span> proof.</h2>
+        </div>
+        <p>Every campaign starts with a hypothesis and ends with a number. I don't chase vanity metrics — I build systems where every rupee is accountable to revenue.</p>
+      </div>
+      <div class="stats-grid" id="stats">
+        <div class="stat">
+          <div class="stat-value" data-target="4.5" data-decimals="1" data-suffix="+">0</div>
+          <div class="stat-label">Years in performance</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" data-target="40" data-prefix="₹" data-suffix="Cr+">0</div>
+          <div class="stat-label">Ad spend managed</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" data-target="6" data-suffix="+">0</div>
+          <div class="stat-label">Industries served</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" data-target="12" data-suffix="+">0</div>
+          <div class="stat-label">Brands scaled</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section container" id="contact">
+      <div class="cta-card">
+        <h2>Have a number<br/>that needs <span class="text-gradient italic">moving?</span></h2>
+        <a href="mailto:hello@sarnabdas.com" class="btn btn-primary" style="margin-top:2.5rem;font-size:1.125rem;padding:1rem 2rem;">Let's talk growth →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <span class="brand-dot"></span>
+            <span class="brand-name">Sarnab Das</span>
+          </div>
+          <p class="text-muted" style="margin-top:1rem;max-width:24rem;">Performance marketer building accountable growth systems for brands that take numbers seriously.</p>
+        </div>
+        <div>
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#words">Words</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Else where</h4>
+          <ul>
+            <li><a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noreferrer">Twitter</a></li>
+            <li><a href="mailto:hello@sarnabdas.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> Sarnab Das · Built with intention.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Marquee
+    const industries = ["Edtech", "Real Estate", "E-commerce", "D2C", "SaaS", "Fintech"];
+    const marquee = document.getElementById('marquee');
+    const buildSet = () => industries.map(i =>
+      `<div><span>${i}</span><span class="star">✦</span></div>`
+    ).join('');
+    marquee.innerHTML = buildSet() + buildSet() + buildSet();
+
+    // Count-up stats
+    const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+    const animate = (el) => {
+      const target = parseFloat(el.dataset.target);
+      const decimals = parseInt(el.dataset.decimals || '0', 10);
+      const prefix = el.dataset.prefix || '';
+      const suffix = el.dataset.suffix || '';
+      const duration = 1600;
+      const t0 = performance.now();
+      const tick = (now) => {
+        const p = Math.min(1, (now - t0) / duration);
+        const v = target * easeOutCubic(p);
+        el.textContent = `${prefix}${v.toFixed(decimals)}${suffix}`;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+    const statsEl = document.getElementById('stats');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          statsEl.querySelectorAll('.stat-value').forEach(animate);
+          io.disconnect();
+        }
+      });
+    }, { threshold: 0.3 });
+    io.observe(statsEl);
+
+    // Scroll spy for nav
+    const navLinks = document.querySelectorAll('.nav a');
+    const sections = ['#top','#about','#contact'].map(s => document.querySelector(s));
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY + 120;
+      let current = '#top';
+      sections.forEach(s => { if (s && s.offsetTop <= y) current = '#' + s.id; });
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === current));
+    }, { passive: true });
+  </script>
+</body>
+</html>
